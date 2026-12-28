@@ -158,7 +158,7 @@ ol.plain li{margin:7px 0}
       </div>
     </div>
     <div class="card home-card">
-      <a class="btn main" href="#" data-download>Download Android</a>
+      <a class="btn main" href="https://github.com/46frty78-star/keepforge.online/releases/download/v2.8.0/KeepForge.apk">Download Android</a>
       <button class="btn main navy" type="button" data-mine>▶&nbsp; Start Mining</button>
       <a class="biglink" href="#download" data-goto="download">Windows · Mac · Linux</a>
     </div>
@@ -176,17 +176,17 @@ ol.plain li{margin:7px 0}
     <div class="card">
       <div class="row"><span class="picon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.8h3"/></svg></span><div class="grow"><span class="name">Android</span><small>KeepForge.apk</small>
         <details><summary>How to install</summary><ol class="steps"><li>Tap Download, open <b>KeepForge.apk</b>, tap Install. Allow installs from your browser if Android asks.</li><li>Open KeepForge → Wallet → Create wallet. Write your address + secret key on paper and hide it.</li><li>Plug in your phone. Mine tab → Start Mining.</li><li>Sends open 1 Jan 2027.</li></ol></details></div>
-        <a class="btn" href="#" data-download>Download</a></div>
+        <a class="btn" href="https://github.com/46frty78-star/keepforge.online/releases/download/v2.8.0/KeepForge.apk">Download</a></div>
       <div class="row"><span class="picon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg></span><div class="grow"><span class="name">Windows</span><small>Download, open, create wallet, Start Mining</small>
         <details><summary>How to install</summary><ol class="steps"><li>Download and extract the zip.</li><li>Double-click KeepForge.cmd. The app opens in your browser on this computer only.</li><li>Create wallet. Write your address + secret key on paper and hide it.</li><li>Press Start Mining. Sends open 1 Jan 2027.</li></ol></details></div>
-        <a class="btn" href="#" data-download>Download</a></div>
+        <a class="btn" href="https://github.com/46frty78-star/keepforge.online/releases/download/v2.8.0/KeepForge-Windows.zip">Download</a></div>
       <div class="row"><span class="picon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M3 19h18l-1.6-3H4.6L3 19z"/></svg></span><div class="grow"><span class="name">Mac</span><small>Download, open, create wallet, Start Mining</small>
         <details><summary>How to install</summary><ol class="steps"><li>Download and extract the zip.</li><li>Drag KeepForge.app to Applications. Right-click it → Open the first time.</li><li>Create wallet. Write your address + secret key on paper and hide it.</li><li>Press Start Mining. Sends open 1 Jan 2027.</li></ol></details></div>
-        <a class="btn" href="#" data-download>Download</a></div>
+        <a class="btn" href="https://github.com/46frty78-star/keepforge.online/releases/download/v2.8.0/KeepForge-Mac.zip">Download</a></div>
       <div class="row"><span class="picon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12.5 15.5H17"/></svg></span><div class="grow"><span class="name">Linux</span><small>Download, open, create wallet, Start Mining</small>
         <details><summary>How to install</summary><ol class="steps"><li>Download and extract.</li><li>Double-click KeepForge.sh. The app opens in your browser on this computer only.</li><li>Create wallet. Write your address + secret key on paper and hide it.</li><li>Press Start Mining. Sends open 1 Jan 2027.</li></ol></details></div>
-        <a class="btn" href="#" data-download>Download</a></div>
-      <details><summary>Verify Android file</summary><p class="note">SHA-256<br><code>78a99493d6e34f71691c7323822b25cece7ab75c851751cf4df45c98bdf955dc</code></p></details>
+        <a class="btn" href="https://github.com/46frty78-star/keepforge.online/releases/download/v2.8.0/KeepForge-Linux.tar.gz">Download</a></div>
+      <details><summary>Verify Android file</summary><p class="note">SHA-256<br><code>1bd3b9c6100453f6aba287a3de3dca45c23ec31878eacf524763c37454bc1fd6</code></p></details>
     </div>
   </section>
 
@@ -213,7 +213,7 @@ ol.plain li{margin:7px 0}
       <li>Write the key on paper. Never share it.</li>
     </ol></div>
     <div class="card">
-      <a class="btn main" href="#" data-download>Download Android</a>
+      <a class="btn main" href="https://github.com/46frty78-star/keepforge.online/releases/download/v2.8.0/KeepForge.apk">Download Android</a>
       <p class="note">Wallet open now · Sends open 1 Jan 2027</p>
     </div>
   </section>
@@ -292,9 +292,6 @@ function go(id,push){
 }
 document.querySelectorAll("[data-goto]").forEach(function(a){
   a.addEventListener("click",function(e){e.preventDefault();go(a.dataset.goto,true);});
-});
-document.querySelectorAll("[data-download]").forEach(function(a){
-  a.addEventListener("click",function(e){e.preventDefault();showMsg("Downloads open soon. Mining starts after final signing.");});
 });
 document.querySelectorAll("[data-mine]").forEach(function(b){
   b.addEventListener("click",function(){showMsg("Mining open now. Open the app \u2192 tap Start Mining.");});
