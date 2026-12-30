@@ -170,110 +170,77 @@ details[open] .whybtn .chev{transform:rotate(90deg)}
 }
 :focus{outline:none!important}button:focus-visible,a:focus-visible{box-shadow:0 0 0 3px rgba(59,130,246,.45)!important}::selection{background:rgba(59,130,246,.45);color:#fff}
 </style>
+
+
 <style>
-/* v2.8.26 premium dark navy (solid, no fixed gradient ghosting) */
-body{background:#060f24!important;color:#eaf1ff!important}
-.card{background:#0b1e42!important;border:1px solid #1e3a73!important;box-shadow:0 18px 44px rgba(0,0,0,.55)!important}
-section,header{background:transparent!important}
-.tabbar{background:rgba(6,15,36,.97)!important;border-top:1px solid #1c3568!important}
-.brand{color:#fff!important}.tab{color:#9db8e8!important}
-.tab[aria-selected="true"]{background:#1f6ae1!important;color:#fff!important}
-h1,h2{color:#fff!important}h1 span{color:#57b6ff!important}
-.sub,.note,.steps,.checks,.list,.mono{color:#b9c9e4!important}
-.note b,.steps b{color:#fff!important}
-.row{border-bottom:1px solid #1c3568!important}
-.row small,.row .size{color:#9db8e8!important}
-.picon{background:#14305f!important;color:#9fd0ff!important}
-.count div,.home .count div,.dl-timer .count div{background:#0a1c40!important;border:1px solid #274a8c!important;box-shadow:none!important}
-.count b{color:#fff!important}
-.count span{color:#9db8e8!important}
-.status{color:#7cc4ff!important}
-.whybtn{background:#10254f!important;border:1px solid #274a8c!important;color:#fff!important}
-.whybtn .chev{background:#14305f!important;color:#9fd0ff!important}
-.copy{background:#10254f!important;border:2px solid #274a8c!important;color:#fff!important}
-.list li,.checks li{border-bottom:1px solid #1c3568!important}
-.divider{border-top:1px solid #1c3568!important}
-.dl-more{border-top:1px solid #1c3568!important}
-summary{color:#7cc4ff!important}
-.msg{background:#10254f!important;border:1px solid #274a8c!important;color:#fff!important}
-</style>
-<style>
-/* Download tab — clean premium tiles, one screen */
+/* Premium white — light navy/blue. Layout/taps/links unchanged from dark v2.8.28. */
+:root{--kf-ink:#0a1f3d;--kf-muted:#51637c;--kf-dim:#71839c;--kf-line:#d9e4f2;--kf-line-soft:#e7eef7;--kf-blue:#1663d6;--kf-sky:#2b8bf5}
+html{background:#f4f7fc}
+body{min-height:100dvh;background:radial-gradient(900px 520px at 50% -140px,#dbeafe 0%,#eef4fc 46%,#f7f9fd 100%)!important;background-repeat:no-repeat!important;color:var(--kf-ink)!important}
+.card{background:linear-gradient(180deg,#ffffff,#fbfdff)!important;border:1px solid var(--kf-line)!important;box-shadow:0 16px 38px rgba(16,55,110,.10),inset 0 1px 0 #fff!important}
+h1,h2,.brand,.row .name{color:var(--kf-ink)!important}
+h1 span{color:var(--kf-blue)!important}
+.sub,.note,.steps,.checks,.list,.mono{color:var(--kf-muted)!important}
+.note b,.steps b{color:var(--kf-ink)!important}
+.row small,.row .size,.count span{color:var(--kf-dim)!important}
+.status{color:var(--kf-blue)!important}
+/* Primary buttons: blue gradient, white text */
+.btn{background:linear-gradient(135deg,#35a4ff 0%,#1b74e8 55%,#1258c4 100%)!important;color:#fff!important;border:1px solid rgba(18,88,196,.35)!important;box-shadow:0 10px 24px rgba(23,110,230,.28),inset 0 1px 0 rgba(255,255,255,.35)!important;text-shadow:0 1px 2px rgba(4,30,80,.25)}
+.btn:hover{background:linear-gradient(135deg,#52b4ff 0%,#2680f2 55%,#1763d6 100%)!important}
+/* Secondary buttons (Start Mining etc): deep navy, clearly visible on white */
+.btn.navy{background:linear-gradient(180deg,#16325f,#0a1f3d)!important;color:#fff!important;border:1px solid #0a1f3d!important;box-shadow:0 10px 24px rgba(10,31,61,.28),inset 0 1px 0 rgba(160,200,255,.25)!important}
+.btn.navy:hover{background:linear-gradient(180deg,#1d4079,#10294f)!important}
+/* Tabs */
+.tabbar{background:rgba(255,255,255,.97)!important;border-top:1px solid var(--kf-line)!important;box-shadow:0 -8px 24px rgba(16,55,110,.08)}
+.tab{color:#5a6f8c!important}
+.tab:hover{color:var(--kf-ink)!important;background:#eaf1fb!important}
+.tab[aria-selected="true"],.tabbar .tab[aria-selected="true"]{background:linear-gradient(135deg,#2b8bf5,#1660cf)!important;color:#fff!important;box-shadow:0 8px 20px rgba(23,110,230,.32),inset 0 1px 0 rgba(255,255,255,.3)!important;border:1px solid rgba(18,88,196,.35)}
+/* Tiles, icons, small controls */
+.count div,.home .count div,.dl-timer .count div{background:linear-gradient(180deg,#ffffff,#f2f7fe)!important;border:1px solid var(--kf-line)!important;box-shadow:0 8px 22px rgba(16,55,110,.08),inset 0 1px 0 #fff!important}
+.count b{color:var(--kf-ink)!important}
+.picon{background:linear-gradient(180deg,#eaf2fe,#dbeafe)!important;color:#1450b4!important;border:1px solid #c9dcfa}
+.whybtn,.copy{background:linear-gradient(180deg,#ffffff,#f2f7fe)!important;border:1px solid var(--kf-line)!important;color:var(--kf-ink)!important;box-shadow:inset 0 1px 0 #fff}
+.copy:hover{border-color:#8fb8ef!important;color:#1450b4!important}
+.whybtn .chev{background:linear-gradient(135deg,#2b8bf5,#1660cf)!important;color:#fff!important}
+summary{color:#1450b4!important}
+.row,.list li,.checks li{border-bottom:1px solid var(--kf-line-soft)!important}
+.divider{border-top:1px solid var(--kf-line-soft)!important}
+.checks li::before{color:var(--kf-blue)!important}
+.biglink,.note a{color:#1450b4!important}
+.msg{background:#eaf2fe!important;border:1px solid #c9dcfa!important;color:var(--kf-ink)!important}
+.brand img,.home .logo{box-shadow:0 0 0 1px #d9e4f2,0 10px 26px rgba(16,55,110,.18)}
+/* Download tab — clean premium tiles, one screen (same layout as dark) */
 #panel-download{max-width:560px}
 #panel-download h2{text-align:center;font-size:34px;margin:2px 0 6px}
 #panel-download .sub{text-align:center;font-size:15px;margin:0 auto 14px}
 #panel-download .dl-timer{max-width:400px;margin:0 auto 16px}
 #panel-download .dl-timer .count div{border-radius:14px;padding:9px 2px}
 #panel-download .card{background:transparent!important;border:0!important;box-shadow:none!important;padding:0;margin:0}
-#panel-download .row{display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#0d2149,#0a1a3c);border:1px solid #21437f;border-radius:18px;padding:14px 14px 14px 16px;margin:0 0 10px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
-#panel-download .row:last-of-type{border-bottom:1px solid #21437f}
-#panel-download .picon{width:46px;height:46px;border-radius:14px;background:#14305f;color:#8fc7ff;margin:0}
+#panel-download .row{display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#ffffff,#f7fbff);border:1px solid var(--kf-line);border-radius:18px;padding:14px 14px 14px 16px;margin:0 0 10px;box-shadow:0 10px 26px rgba(16,55,110,.09),inset 0 1px 0 #fff}
+#panel-download .row:last-of-type{border-bottom:1px solid var(--kf-line)}
+#panel-download .picon{width:46px;height:46px;border-radius:14px;margin:0}
 #panel-download .picon svg{width:23px;height:23px}
-#panel-download .name{display:block;font-size:18px;line-height:1.15;color:#fff}
-#panel-download .size{display:block;margin:3px 0 0;font-size:13px;font-weight:600;color:#8fa8cf}
-#panel-download .btn{min-width:0;min-height:46px;padding:0 20px;border-radius:999px;background:#1f6ae1;font-size:15px;box-shadow:0 8px 20px rgba(31,106,225,.35)}
-#panel-download .btn:hover{background:#2b78f0}
+#panel-download .name{display:block;font-size:18px;line-height:1.15;color:var(--kf-ink)}
+#panel-download .size{display:block;margin:3px 0 0;font-size:13px;font-weight:600;color:var(--kf-dim)}
+#panel-download .btn{min-width:0;min-height:46px;padding:0 20px;border-radius:999px;font-size:15px}
 #panel-download .dl-more{border:0;margin:0}
 #panel-download .dl-more summary{min-height:40px;font-size:14px}
 #panel-download .note{text-align:center;font-size:13px;margin:8px 6px 2px}
-#panel-download .install-head{text-align:center;font-size:13px;font-weight:700;color:#8fa8cf;margin:10px 0 7px;letter-spacing:.02em}
+#panel-download .install-head{text-align:center;font-size:13px;font-weight:700;color:var(--kf-dim);margin:10px 0 7px;letter-spacing:.02em}
 #panel-download .install-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-#panel-download .install-grid details{background:#0a1a3c;border:1px solid #21437f;border-radius:13px}
+#panel-download .install-grid details{background:linear-gradient(180deg,#ffffff,#f7fbff);border:1px solid var(--kf-line);border-radius:13px;box-shadow:0 6px 18px rgba(16,55,110,.06)}
 #panel-download .install-grid details[open]{grid-column:1/-1}
-#panel-download .install-grid summary{min-height:42px;padding:0 14px;font-size:14px;font-weight:700;color:#cfe2ff;justify-content:center}
-#panel-download .install-grid summary::before{font-size:9px;color:#57b6ff}
+#panel-download .install-grid summary{min-height:42px;padding:0 14px;font-size:14px;font-weight:700;color:#1450b4;justify-content:center}
+#panel-download .install-grid summary::before{font-size:9px;color:var(--kf-sky)}
 #panel-download .install-grid .steps{list-style:none;padding:0 14px 12px;margin:0;font-size:14px}
 #panel-download .install-grid .steps li{margin:0}
 #panel-download .install-grid .note{text-align:left;margin:0;padding:0 14px 12px;font-size:14px}
-#panel-download .install-grid .note a{color:#7cc4ff}
-.tabbar .tab[aria-selected="true"]{background:#14305f!important;color:#fff!important;box-shadow:inset 0 0 0 1px #274a8c}
 @media(max-width:480px){
  #panel-download h2{font-size:30px}
  #panel-download .row{padding:12px;gap:12px;border-radius:16px;margin-bottom:9px}
  #panel-download .picon{width:42px;height:42px;border-radius:12px}
  #panel-download .btn{padding:0 16px;min-height:44px}
 }
-</style>
-<style>
-/* Premium dark-navy palette — matches app. One colour system for every button/tab/card. */
-:root{--kf-bg:#050d1f;--kf-card1:#0e2450;--kf-card2:#081736;--kf-line:rgba(96,150,235,.28);--kf-line-soft:rgba(96,150,235,.16);--kf-text:#f2f7ff;--kf-muted:#a9bede;--kf-dim:#7f96bd;--kf-sky:#4db2ff}
-html{background:var(--kf-bg)}
-body{min-height:100dvh;background:radial-gradient(900px 520px at 50% -120px,#123067 0%,#081736 46%,var(--kf-bg) 100%)!important;background-repeat:no-repeat!important;color:var(--kf-text)!important}
-#panel-mine .btn.main{background:linear-gradient(135deg,#35a4ff 0%,#1b74e8 55%,#1258c4 100%)!important;border:1px solid rgba(150,205,255,.55)!important;box-shadow:0 10px 24px rgba(23,110,230,.42),inset 0 1px 0 rgba(255,255,255,.28)!important}
-.card,#panel-download .row,#panel-download .install-grid details{background:linear-gradient(180deg,var(--kf-card1),var(--kf-card2))!important;border:1px solid var(--kf-line)!important;box-shadow:0 16px 38px rgba(0,0,0,.45),inset 0 1px 0 rgba(160,200,255,.12)!important}
-h1,h2,.brand,.row .name{color:var(--kf-text)!important}
-h1 span{color:var(--kf-sky)!important}
-.sub,.note,.steps,.checks,.list{color:var(--kf-muted)!important}
-.row small,.row .size,#panel-download .size,.count span{color:var(--kf-dim)!important}
-.status{color:#8fd0ff!important}
-/* Primary buttons: blue gradient, white text */
-.btn,#panel-download .btn{background:linear-gradient(135deg,#35a4ff 0%,#1b74e8 55%,#1258c4 100%)!important;color:#fff!important;border:1px solid rgba(150,205,255,.55)!important;box-shadow:0 10px 24px rgba(23,110,230,.42),inset 0 1px 0 rgba(255,255,255,.28)!important;text-shadow:0 1px 2px rgba(4,30,80,.35)}
-.btn:hover,#panel-download .btn:hover{background:linear-gradient(135deg,#52b4ff 0%,#2680f2 55%,#1763d6 100%)!important}
-/* Secondary buttons (Start Mining etc): lifted navy, clearly visible — never near-black */
-.btn.navy{background:linear-gradient(180deg,#1a3a74,#122a58)!important;color:#eaf3ff!important;border:1px solid rgba(110,165,245,.5)!important;box-shadow:0 10px 24px rgba(0,0,0,.4),inset 0 1px 0 rgba(160,200,255,.22)!important}
-.btn.navy:hover{background:linear-gradient(180deg,#21478c,#173468)!important}
-/* Tabs */
-.tabbar{background:rgba(5,13,31,.97)!important;border-top:1px solid var(--kf-line-soft)!important}
-.tab{color:#93a9cf!important}
-.tab:hover{color:#fff!important;background:rgba(38,84,165,.28)!important}
-.tab[aria-selected="true"],.tabbar .tab[aria-selected="true"]{background:linear-gradient(135deg,#2b8bf5,#1660cf)!important;color:#fff!important;box-shadow:0 8px 20px rgba(23,110,230,.4),inset 0 1px 0 rgba(255,255,255,.25)!important;border:1px solid rgba(150,205,255,.45)}
-/* Tiles, icons, small controls */
-.count div,.home .count div,.dl-timer .count div{background:linear-gradient(180deg,#0e2450,#081736)!important;border:1px solid var(--kf-line)!important;box-shadow:inset 0 1px 0 rgba(160,200,255,.12)!important}
-.count b{color:#fff!important}
-.picon,#panel-download .picon{background:linear-gradient(180deg,#1c4079,#132c59)!important;color:#9fd4ff!important;border:1px solid rgba(110,165,245,.4)}
-.whybtn,.copy{background:linear-gradient(180deg,#16325f,#0f254d)!important;border:1px solid var(--kf-line)!important;color:#fff!important;box-shadow:inset 0 1px 0 rgba(160,200,255,.14)}
-.copy:hover{border-color:rgba(150,205,255,.7)!important;color:#cfe8ff!important}
-.whybtn .chev{background:linear-gradient(135deg,#2b8bf5,#1660cf)!important;color:#fff!important}
-summary{color:#8fd0ff!important}
-#panel-download .install-grid summary{color:#d7e8ff!important}
-#panel-download .install-grid summary::before{color:var(--kf-sky)!important}
-#panel-download .install-head{color:var(--kf-dim)!important}
-.row,.list li,.checks li{border-bottom:1px solid var(--kf-line-soft)!important}
-.divider{border-top:1px solid var(--kf-line-soft)!important}
-.checks li::before{color:var(--kf-sky)!important}
-.biglink,.note a{color:#8fd0ff!important}
-.msg{background:linear-gradient(180deg,#16325f,#0f254d)!important;border:1px solid var(--kf-line)!important;color:#fff!important}
-.brand img,.home .logo{box-shadow:0 0 0 1px rgba(110,165,245,.45),0 10px 26px rgba(0,0,0,.5)}
 </style></head>
 <body>
 <main>
